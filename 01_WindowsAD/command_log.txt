@@ -1,0 +1,14 @@
+Get-ChildItem
+Pwd
+Ls
+Cd
+Cd ~
+Touch file1.txt
+Touch file2.txt
+Mkdir
+
+# This script sorted files by .txt,PDFs, and Images
+
+Get-ChildItem *.* | ForEach-Object { if ($_.Extension -eq ".txt") { Move-Item $_.Name TextFiles }
+Elseif ($_.Extension -eq ".pdf") {Move-Item $_.Name PDFs }
+Else if ($_.Extension -match ".ppg|png") {Move-Item $_.Name Images }

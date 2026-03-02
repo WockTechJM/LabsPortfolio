@@ -1,0 +1,19 @@
+Lab: Windows AD Setup
+Date: March 2026
+Objective:
+- Deploy Windows Server VM
+- Configure Active Directory
+- Create users and groups
+- Test permissions and access
+
+Actions Taken:
+- Created VM and installed Windows Server
+- Added AD roles and features
+- Created Organizational Units (OUs) and groups
+- Configured user accounts and set permissions
+- Tested login and access control
+
+Observations / Lessons Learned:
+- Always test AD login from a separate VM
+- Naming conventions for OUs and groups help avoid confusion
+- Proper folder structure keeps lab files organized
